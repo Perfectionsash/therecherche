@@ -16,7 +16,7 @@ export interface CustomImageProps extends Omit<ImgHTMLAttributes<HTMLImageElemen
 }
 
 export const CustomImage = forwardRef<HTMLImageElement, CustomImageProps>(
-  ({ src, alt, fill, priority, sizes, className, placeholder = "blur", blurDataURL, ...props }, ref) => {
+  ({ src, alt, fill, priority, sizes, className, placeholder = "empty", blurDataURL, ...props }, ref) => {
     const [isLoading, setIsLoading] = useState(true);
     const [hasError, setHasError] = useState(false);
 

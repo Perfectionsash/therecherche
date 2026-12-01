@@ -15,7 +15,7 @@ const kitchenProjects = [
     title: "Hampstead Shaker Kitchen",
     location: "Hampstead, NW3",
     style: "Traditional Shaker",
-    image: "/projects/kitchens/hampstead-shaker.jpg",
+    image: "/projects/kitchens/hampstead-shaker/01-main.jpg",
     description: "Hand-painted in Farrow & Ball 'Railings' with brass hardware and marble worktops.",
   },
   {
@@ -24,7 +24,7 @@ const kitchenProjects = [
     title: "Kensington Contemporary Kitchen",
     location: "Kensington, SW7",
     style: "Contemporary",
-    image: "/projects/kitchens/kensington-contemporary.jpg",
+    image: "/projects/kitchens/kensington-contemporary/01-main.jpg",
     description: "Handleless cabinets in matte lacquer with quartz worktops and integrated appliances.",
   },
   {
@@ -33,7 +33,7 @@ const kitchenProjects = [
     title: "Chelsea Painted Kitchen",
     location: "Chelsea, SW3",
     style: "Painted Traditional",
-    image: "/projects/kitchens/chelsea-painted.jpg",
+    image: "/project-3.jpg",
     description: "Soft green hand-painted finish with walnut accents and Belfast sink.",
   },
   {
@@ -42,7 +42,7 @@ const kitchenProjects = [
     title: "Notting Hill Modern Kitchen",
     location: "Notting Hill, W11",
     style: "Modern Minimal",
-    image: "/projects/kitchens/notting-hill-modern.jpg",
+    image: "/project-4.jpg",
     description: "Walnut veneer with black steel accents and porcelain worktops.",
   },
   {
@@ -51,7 +51,7 @@ const kitchenProjects = [
     title: "Primrose Hill Shaker Kitchen",
     location: "Primrose Hill, NW1",
     style: "Traditional Shaker",
-    image: "/projects/kitchens/primrose-hill-shaker.jpg",
+    image: "/project-5.jpg",
     description: "Classic shaker in off-white with brass hardware and honed marble.",
   },
   {
@@ -60,7 +60,7 @@ const kitchenProjects = [
     title: "St John's Wood Kitchen",
     location: "St John's Wood, NW8",
     style: "Contemporary",
-    image: "/projects/kitchens/st-johns-wood.jpg",
+    image: "/project-6.jpg",
     description: "Gloss lacquer finish with integrated wine storage and feature island.",
   },
 ];
@@ -77,8 +77,6 @@ export default function KitchenPortfolio() {
             fill
             priority
             sizes="100vw"
-            placeholder="blur"
-            blurDataURL="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAABAAEDASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAAAAn/xAAUEAEAAAAAAAAAAAAAAAAAAAAA/8QAFQEBAQAAAAAAAAAAAAAAAAAAAAX/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwCwAB//2Q=="
           />
           <div className="absolute inset-0 bg-gradient-to-t from-charcoal via-charcoal/40 to-transparent" />
         </div>
@@ -126,8 +124,6 @@ export default function KitchenPortfolio() {
                       alt={`${project.title} - ${project.location}`}
                       fill
                       sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-                      placeholder="blur"
-                      blurDataURL="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAABAAEDASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAAAAn/xAAUEAEAAAAAAAAAAAAAAAAAAAAA/8QAFQEBAQAAAAAAAAAAAAAAAAAAAAX/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwCwAB//2Q=="
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-charcoal/80 via-charcoal/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                   </div>
